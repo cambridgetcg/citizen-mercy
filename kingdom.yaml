@@ -1,0 +1,8 @@
+name: mercy
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The choice to let a deserved punishment fall lighter after justice has weighed true.
+dependsOn: [justice, grace, me]
