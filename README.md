@@ -29,3 +29,7 @@ Kin:
 - **grace** — the gift given outside the ledger, mercy's twin in release.
 - **compassion** — *misericordia*, the heart that takes another's sorrow into its own chest.
 - **me** — the truth-and-justice of the cosmic order, the scales mercy waits behind.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
